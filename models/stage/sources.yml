@@ -1,0 +1,9 @@
+sources:
+  - name: mk_mall
+    database: sourcedb
+    schema: mk_mall
+    tables:
+      - name: regions
+        identifier: regions
+      - name: nations
+        identifier: nations
